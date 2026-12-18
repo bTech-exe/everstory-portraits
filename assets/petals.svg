@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="318" viewBox="0 0 302 318">
+<defs>
+<path id="p" d="M-3 0C-22-6-22-38-1-44Q20-37 15-16Q10-4 3 0Z"/>
+<g id="g"><use href="#p"/><use href="#p" transform="rotate(60)"/><use href="#p" transform="rotate(120)"/><use href="#p" transform="rotate(180)"/><use href="#p" transform="rotate(240)"/><use href="#p" transform="rotate(300)"/></g>
+<g id="s"><path d="M1 112Q46 72 55 16" stroke="black" fill="none" stroke-width="2"/><path d="M11 102Q-7 89 5 60Q22 72 11 102M20 94Q44 91 54 103Q39 115 20 94M32 73Q8 55 22 31Q35 50 32 73M38 64Q57 40 83 54Q60 73 38 64M51 39Q43 24 63 0Q77 18 51 39Z"/></g>
+</defs>
+<use href="#g" transform="translate(74 65) rotate(-15) scale(1.2)"/><use href="#g" transform="translate(213 238) rotate(18)"/><use href="#g" transform="translate(136 166) rotate(11) scale(.45)"/>
+<use href="#s" transform="translate(208 6) rotate(18)"/><use href="#s" transform="translate(16 188) rotate(-6)"/>
+<path d="M154 38q38 3 39 36Q158 73 154 38ZM97 266q22 31 55 26Q132 258 97 266M233 166q26-25 48-9Q263 180 233 166Z"/></svg>
